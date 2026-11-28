@@ -1,7 +1,7 @@
 {
   "version": "v582-sti-atelier-v386",
-  "versionPubliee": "v710",
-  "generatedAt": "2026-11-28T20:06:41Z",
+  "versionPubliee": "v711",
+  "generatedAt": "2026-11-28T20:20:48Z",
   "scope": "installation-complete-windows-sans-doublons-de-casse",
   "totalFiles": 837,
   "totalBytes": 1581709453,
@@ -4189,7 +4189,7 @@
     {
       "path": "sw.js",
       "bytes": 120546,
-      "gitSha": "506b42b791bf3b586fd02454e163688adbdab3c5"
+      "gitSha": "7a1df8786fb723f6e4ccfaae06bccf8bc4bb766c"
     }
   ]
 }

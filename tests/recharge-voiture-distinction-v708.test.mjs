@@ -102,7 +102,7 @@ test('v708 : le catalogue et le lecteur ne peuvent plus confondre les deux slugs
 
 test('v708 : les fichiers clarifiés repartent chez les appareils installés', () => {
   const sw = read('sw.js');
-  assert.match(sw, /var VERSION_PUBLIEE = "v710";/);
+  assert.match(sw, /var VERSION_PUBLIEE = "v711";/);
   /* v709 : les trois pages dont la carte Bac pratique change repartent avec
      leur propre révision ; le catalogue et le lecteur commun restent en v708. */
   for (const page of ['./cours/php.html', './index.html', './exercices/series-exercices.html'])

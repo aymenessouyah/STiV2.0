@@ -32,6 +32,10 @@ test('v710 : le nouveau sujet déposé est complet en clair (partie JavaScript c
   const lisezmoi = read(`${BASE}/LISEZMOI.txt`);
   assert.match(lisezmoi, /Partie 2 JavaScript = 8/);
   assert.match(lisezmoi, /Partie 4 PHP = 10/);
+  /* v711 : le LISEZMOI annonce 6 h, comme l’énoncé élève (il disait 4 h). */
+  assert.match(lisezmoi, /\(4eme SI, 6 h, \/30\)/);
+  assert.ok(!lisezmoi.includes('4 h, /30'));
+
 });
 
 test('v710 : le corrigé ZIP régénéré contient le site complet, à l’octet près', () => {
@@ -66,7 +70,7 @@ test('v710 : les pages annoncent le projet 6 h / 30 points, plus l’ancien 3 h'
     assert.ok(code.includes('mysqli_query'), php);
   }
   const sw = read('sw.js');
-  assert.match(sw, /var VERSION_PUBLIEE = "v710";/);
+  assert.match(sw, /var VERSION_PUBLIEE = "v711";/);
   for (const livrable of ['enonce/Enonce_Recharge_VE.pdf', 'Recharge_VE_Ressources.zip',
                           'corrige/Recharge_VE_Corrige.zip'])
     assert.ok(sw.includes(`{ url: "./${BASE}/${livrable}", revision: "recharge-ve-projet-v710"`), livrable);
