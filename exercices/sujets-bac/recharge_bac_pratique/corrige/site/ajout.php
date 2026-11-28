@@ -35,7 +35,7 @@ if (isset($_POST['ok'])) {
 </head>
 <body>
 <h1>Enregistrer une recharge</h1>
-<p><a href="index.html">Accueil</a> | <a href="liste.php">Bornes</a> | <a href="ajout.php">Nouvelle recharge</a></p>
+<p><a href="index.html">Accueil</a> | <a href="liste.php">Bornes</a> | <a href="reservation.html">Réserver</a> | <a href="ajout.php">Nouvelle recharge</a></p>
 <?php
 if ($message != "") {
   echo "<p><strong>".$message."</strong></p>";

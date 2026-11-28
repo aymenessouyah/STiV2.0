@@ -1,10 +1,10 @@
 {
   "version": "v582-sti-atelier-v386",
-  "versionPubliee": "v709",
-  "generatedAt": "2026-11-28T09:54:41Z",
+  "versionPubliee": "v710",
+  "generatedAt": "2026-11-28T20:06:41Z",
   "scope": "installation-complete-windows-sans-doublons-de-casse",
   "totalFiles": 837,
-  "totalBytes": 1581344152,
+  "totalBytes": 1581709453,
   "files": [
     {
       "path": "404.html",
@@ -1493,8 +1493,8 @@
     },
     {
       "path": "cours/javascript.html",
-      "bytes": 148751,
-      "gitSha": "8b6f80316daab461fa041139e8b5185bb475114f"
+      "bytes": 148760,
+      "gitSha": "9e16d31aab2e3005840fed9457ba2146cb430b5c"
     },
     {
       "path": "cours/php-mysqli.html",
@@ -1503,8 +1503,8 @@
     },
     {
       "path": "cours/php.html",
-      "bytes": 216578,
-      "gitSha": "aa4c505152da151430348cb2f254e73f14ab2fd0"
+      "bytes": 216587,
+      "gitSha": "617f51dc761ee1225ea80251fe840f36156a0b45"
     },
     {
       "path": "cours/sql-bases-ldd-lmd-lcd.html",
@@ -1523,8 +1523,8 @@
     },
     {
       "path": "cours/sql.html",
-      "bytes": 154906,
-      "gitSha": "784c02cfac3ea210a39b8774f3930a7888282e80"
+      "bytes": 154915,
+      "gitSha": "0a5a3be47634083cdcd9cc5e0f2f4a7421df7e0f"
     },
     {
       "path": "cours/systemes-technologies-internet.html",
@@ -3303,8 +3303,8 @@
     },
     {
       "path": "exercices/series-exercices.html",
-      "bytes": 117981,
-      "gitSha": "8f2b1073a80d627b40c54377931126b6d66c8187"
+      "bytes": 118014,
+      "gitSha": "f360bec8875e40d1ffaf6591954c3055aa2bd48f"
     },
     {
       "path": "exercices/sql/CommentConstruireunerequêteSQL.html",
@@ -3503,18 +3503,18 @@
     },
     {
       "path": "exercices/sujets-bac/recharge_bac_pratique/Recharge_VE_Ressources.zip",
-      "bytes": 6557,
-      "gitSha": "dcc07ec8e9877fdebef59eccd85592cd9734e767"
+      "bytes": 131258,
+      "gitSha": "aeba0a6cddf89a9152c77f8cd8d88a45216434c2"
     },
     {
       "path": "exercices/sujets-bac/recharge_bac_pratique/corrige/Recharge_VE_Corrige.zip",
-      "bytes": 11611,
-      "gitSha": "cce29f4307d568bf9de0f9155bd227f91fe43cfc"
+      "bytes": 140485,
+      "gitSha": "3b2fffcfc47215cb91f7a409518de3e34991388c"
     },
     {
       "path": "exercices/sujets-bac/recharge_bac_pratique/enonce/Enonce_Recharge_VE.pdf",
-      "bytes": 189199,
-      "gitSha": "f68ee3561dc69bdcd86ba24912b2a9d97c3c1053"
+      "bytes": 300847,
+      "gitSha": "da746435f571649e1b15205e2fb21b3e41463a86"
     },
     {
       "path": "exercices/sujets-bac/style-bac-2024-corrige.pdf",
@@ -3578,8 +3578,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 74671,
-      "gitSha": "91d2d94f3345f4dc91485387abf2c282b81e81ee"
+      "bytes": 74681,
+      "gitSha": "73676041c0187dc2f0fd3b8215c4e887ab659e38"
     },
     {
       "path": "livre-smart.html",
@@ -4188,8 +4188,8 @@
     },
     {
       "path": "sw.js",
-      "bytes": 120538,
-      "gitSha": "3d3fc56ddc1aa3543ce832a80798f96b53ea5d96"
+      "bytes": 120546,
+      "gitSha": "506b42b791bf3b586fd02454e163688adbdab3c5"
     }
   ]
 }

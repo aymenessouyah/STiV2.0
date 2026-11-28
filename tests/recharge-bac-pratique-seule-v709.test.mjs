@@ -26,7 +26,7 @@ test('v709 : les cartes Similaire Bac Pratique Recharge ne proposent que 11:06',
   assert.ok(!carteCours.includes('12:01'), 'cours PHP : aucune durée 12:01 dans la carte Bac pratique');
 
   const accueil = read('index.html');
-  const details = accueil.split('<summary>Recharge Véhicule électrique — TP pratique 3 h</summary>')[1].split('</details>')[0];
+  const details = accueil.split('<summary>Recharge Véhicule électrique — Projet pratique 6 h (/30)</summary>')[1].split('</details>')[0];
   assert.ok(details.includes(`data-video-open="${ANCIEN}"`));
   assert.ok(!details.includes(NOUVEAU), 'accueil : aucun slug 12:01 dans le bloc Bac pratique');
   assert.ok(!details.includes('12:01'), 'accueil : aucune durée 12:01 dans le bloc Bac pratique');
@@ -55,8 +55,8 @@ test('v709 : la capsule 12:01 reste disponible à sa place dans le cours', () =>
   assert.ok(bloc.includes(MP4_NOUVEAU));
 
   const sw = read('sw.js');
-  assert.match(sw, /var VERSION_PUBLIEE = "v709";/);
+  assert.match(sw, /var VERSION_PUBLIEE = "v710";/);
   for (const page of ['./cours/php.html', './index.html', './exercices/series-exercices.html'])
-    assert.ok(sw.includes(`{ url: "${page}", revision: "bac-pratique-recharge-seule-v709"`), page);
+    assert.ok(sw.includes(`{ url: "${page}", revision: "recharge-ve-projet-v710"`), page);
   assert.ok(sw.includes(`"./assets/videos/${MP4_NOUVEAU}"`), 'MP4 12:01 toujours livré hors-ligne');
 });
