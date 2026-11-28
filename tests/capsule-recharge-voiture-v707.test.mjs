@@ -91,7 +91,7 @@ test('la capsule Recharge voiture remplace le « vidéo à venir » du chapitre 
   assert.ok(cours.includes(`../${MP4}`));
 
   const sw = read('sw.js');
-  assert.match(sw, /var VERSION_PUBLIEE = "v710";/);
+  assert.match(sw, /var VERSION_PUBLIEE = "v711";/);
   for (const chemin of [`./${MP4}`, `./${VTT}`])
     assert.ok(sw.includes(`"${chemin}"`), chemin);
   /* v708 : les libellés distinguent les deux capsules ; v709 : les pages dont

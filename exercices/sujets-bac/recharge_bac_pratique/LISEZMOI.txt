@@ -1,4 +1,4 @@
-PROJET PRATIQUE - BORNES DE RECHARGE POUR VEHICULES ELECTRIQUES (4eme SI, 4 h, /30)
+PROJET PRATIQUE - BORNES DE RECHARGE POUR VEHICULES ELECTRIQUES (4eme SI, 6 h, /30)
 Enseignant : Aymen Essouyah - Lycee Rafeha
 
 Bareme : Partie 1 HTML5/CSS3 = 7 | Partie 2 JavaScript = 8 | Partie 3 SQL = 5 | Partie 4 PHP = 10

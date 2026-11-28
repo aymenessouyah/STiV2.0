@@ -88,7 +88,7 @@ test('la capsule Recharge VE est annoncée sur les pages du sujet et hors-ligne'
   assert.ok(read('exercices/series-exercices.html').includes(`data-video-open="${SLUG}"`), 'catalogue des séries');
 
   const sw = read('sw.js');
-  assert.match(sw, /var VERSION_PUBLIEE = "v710";/);
+  assert.match(sw, /var VERSION_PUBLIEE = "v711";/);
   for (const chemin of [`./${MP4}`, `./${VTT}`])
     assert.ok(sw.includes(`"${chemin}"`), chemin);
   /* v708 : les libellés distinguent les deux capsules ; v709 : les pages dont
