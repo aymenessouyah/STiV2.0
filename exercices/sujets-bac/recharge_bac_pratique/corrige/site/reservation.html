@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Réserver une recharge</title>
+<link rel="stylesheet" href="style.css">
+<script src="controle.js"></script>
+</head>
+<body>
+<header>
+  <img src="logo.png" alt="Logo ChargeTN" width="60" height="60">
+  <h1 id="titre">ChargeTN : recharge de véhicules électriques</h1>
+</header>
+
+<nav>
+  <a class="lien" href="index.html">Accueil</a>
+  <a class="lien" href="liste.php">Bornes</a>
+  <a class="lien" href="reservation.html">Réserver</a>
+  <a class="lien" href="ajout.php">Nouvelle recharge</a>
+</nav>
+
+<main>
+  <section id="gauche">
+    <h2>Réserver une recharge</h2>
+    <form id="fr" onsubmit="return controler()" novalidate>
+      <fieldset>
+        <legend>Conducteur</legend>
+        <label for="nom">Nom et prénom</label>
+        <input type="text" id="nom" placeholder="Ali Ben Salah" required>
+        <label for="email">E-mail</label>
+        <input type="email" id="email" placeholder="ali@mail.tn" required>
+        <label for="tel">Téléphone</label>
+        <input type="tel" id="tel" placeholder="98 123 456" required>
+        <label for="immat">Immatriculation</label>
+        <input type="text" id="immat" placeholder="123 TUN 4567" required>
+      </fieldset>
+
+      <fieldset>
+        <legend>Recharge</legend>
+        <label for="ville">Ville</label>
+        <input type="text" id="ville" list="villes">
+        <datalist id="villes">
+          <option value="Tunis">
+          <option value="Sousse">
+          <option value="Sfax">
+          <option value="Ariana">
+          <option value="Hammamet">
+        </datalist>
+        <label for="type">Type de borne</label>
+        <select id="type" onchange="changerVideo(this.value)">
+          <option value="0">Lente (AC)</option>
+          <option value="1">Rapide (DC)</option>
+          <option value="2">Ultra-rapide (DC)</option>
+        </select>
+        <label for="date">Date</label>
+        <input type="date" id="date" required>
+        <label for="heure">Heure</label>
+        <input type="time" id="heure" required>
+        <label for="energie">Énergie souhaitée (kWh)</label>
+        <input type="number" id="energie" min="1" max="100" step="0.5" required>
+        <label for="normal"><input type="radio" name="formule" id="normal" checked> Sans abonnement</label>
+        <label for="abonne"><input type="radio" name="formule" id="abonne"> Abonné</label>
+      </fieldset>
+
+      <label for="cgu"><input type="checkbox" id="cgu" onclick="activerBouton()"> J'accepte les conditions d'utilisation</label>
+      <input type="submit" id="valider" value="Valider" disabled>
+      <input type="button" id="modifier" value="Modifier" onclick="verrouiller(false)" disabled>
+    </form>
+
+    <label for="erreurs">Erreurs</label>
+    <textarea id="erreurs" rows="4" cols="60" readonly></textarea>
+    <label for="resume">Résumé de la réservation</label>
+    <textarea id="resume" rows="3" cols="60" readonly></textarea>
+  </section>
+
+  <section id="droite">
+    <h2>Aperçu de la recharge</h2>
+    <video id="video" src="media/lente.mp4" width="320" height="180" controls autoplay loop muted></video>
+    <label for="sourdine"><input type="checkbox" id="sourdine" checked onclick="couperSon()"> Couper le son de la vidéo</label>
+    <audio id="son" autoplay></audio>
+  </section>
+</main>
+
+<footer>
+  <p>&copy; 2026 ChargeTN | Lycée Rafèha</p>
+</footer>
+</body>
+</html>

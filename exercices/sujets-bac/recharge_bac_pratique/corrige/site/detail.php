@@ -11,7 +11,7 @@ $id = $_GET['id'];
 </head>
 <body>
 <h1>Détail de la borne</h1>
-<p><a href="index.html">Accueil</a> | <a href="liste.php">Bornes</a> | <a href="ajout.php">Nouvelle recharge</a></p>
+<p><a href="index.html">Accueil</a> | <a href="liste.php">Bornes</a> | <a href="reservation.html">Réserver</a> | <a href="ajout.php">Nouvelle recharge</a></p>
 <?php
 $r = mysqli_query($cnx, "SELECT nomborne, ville, puissance, libelle, tarifkwh, etat FROM borne b, typeborne t WHERE b.idtype=t.idtype AND idborne=".$id);
 if (mysqli_num_rows($r) == 0) {
