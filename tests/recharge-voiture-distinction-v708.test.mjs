@@ -53,7 +53,7 @@ test('v708 : la carte du TP pratique distingue les deux capsules et leurs durée
 
 test('v708 : les autres accès au sujet Bac pratique ne proposent que la capsule du TP (v709)', () => {
   const accueil = read('index.html');
-  const details = accueil.split('<summary>Recharge Véhicule électrique — TP pratique 3 h</summary>')[1].split('</details>')[0];
+  const details = accueil.split('<summary>Recharge Véhicule électrique — Projet pratique 6 h (/30)</summary>')[1].split('</details>')[0];
   assert.match(details, /Capsule TP pratique : les 4 pages PHP \(11:06\)/);
   assert.ok(!details.includes(`data-video-open="${NOUVEAU}"`), 'accueil : pas de raccourci 12:01 dans le bloc Bac pratique');
   assert.ok(!details.includes(MP4_NOUVEAU), 'accueil : pas de MP4 du cours dans le bloc Bac pratique');
@@ -102,11 +102,11 @@ test('v708 : le catalogue et le lecteur ne peuvent plus confondre les deux slugs
 
 test('v708 : les fichiers clarifiés repartent chez les appareils installés', () => {
   const sw = read('sw.js');
-  assert.match(sw, /var VERSION_PUBLIEE = "v709";/);
+  assert.match(sw, /var VERSION_PUBLIEE = "v710";/);
   /* v709 : les trois pages dont la carte Bac pratique change repartent avec
      leur propre révision ; le catalogue et le lecteur commun restent en v708. */
   for (const page of ['./cours/php.html', './index.html', './exercices/series-exercices.html'])
-    assert.ok(sw.includes(`{ url: "${page}", revision: "bac-pratique-recharge-seule-v709"`), page);
+    assert.ok(sw.includes(`{ url: "${page}", revision: "recharge-ve-projet-v710"`), page);
   for (const page of ['./assets/js/app.js', './assets/js/lecteur-commun.js'])
     assert.ok(sw.includes(`{ url: "${page}", revision: "${REVISION}"`), page);
   /* Le lecteur historique et les MP4 ne changent pas dans ce lot. */
