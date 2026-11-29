@@ -1,0 +1,870 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:03.142
+Bienvenue dans STI Version 2.0.
+
+00:00:03.142 --> 00:00:07.716
+Aujourd'hui, nous corrigeons le nouveau
+projet pratique Recharge Véhicule
+
+00:00:07.716 --> 00:00:09.533
+électrique, le site ChargeTN.
+
+00:00:09.533 --> 00:00:14.733
+Le sujet compte quatre parties, sur trente
+points : HTML5 et CSS3 pour sept points,
+
+00:00:14.733 --> 00:00:17.865
+JavaScript pour huit, SQL pour cinq, PHP
+pour dix.
+
+00:00:17.865 --> 00:00:22.877
+Cette vidéo corrige en détail les trois
+premières parties : les deux pages HTML,
+
+00:00:22.877 --> 00:00:27.200
+la feuille de style, le fichier
+controle.js et les sept requêtes SQL.
+
+00:00:27.200 --> 00:00:32.463
+La partie PHP, elle, est corrigée dans la
+vidéo suivante, celle des quatre pages PHP
+
+00:00:32.463 --> 00:00:33.152
+du corrigé.
+
+00:00:33.152 --> 00:00:37.976
+Avant de commencer, ouvrez l'énoncé à la
+dernière page : son annexe liste les
+
+00:00:37.976 --> 00:00:41.171
+fonctions autorisées et celles qui sont
+interdites.
+
+00:00:41.171 --> 00:00:46.183
+Retenez dès maintenant les interdits :
+split et charAt en JavaScript, la méthode
+
+00:00:46.183 --> 00:00:49.692
+push pour les tableaux, et en PHP foreach
+et array_keys.
+
+00:00:49.692 --> 00:00:54.641
+À gauche, la méthode et les pièges ; à
+droite, le code du corrigé, révélé ligne
+
+00:00:54.641 --> 00:00:55.268
+par ligne.
+
+00:00:55.268 --> 00:01:00.468
+Pour chaque partie, nous ferons aussi les
+rappels qui rapportent des points le jour
+
+00:01:00.468 --> 00:01:01.282
+de l'épreuve.
+
+00:01:01.832 --> 00:01:06.747
+Partie 1, HTML5. La page d'accueil
+index.html suit la structure sémantique
+
+00:01:06.747 --> 00:01:07.278
+imposée.
+
+00:01:07.278 --> 00:01:12.326
+Un header avec le logo de soixante pixels,
+son texte alternatif, et le titre
+
+00:01:12.326 --> 00:01:13.655
+d'identifiant titre.
+
+00:01:13.655 --> 00:01:18.636
+Un nav de quatre liens de classe lien :
+Accueil, Bornes, Réserver, Nouvelle
+
+00:01:18.636 --> 00:01:19.234
+recharge.
+
+00:01:19.234 --> 00:01:24.414
+Un main qui contient deux sections, puis
+un footer avec le copyright du lycée.
+
+00:01:24.414 --> 00:01:29.728
+Rappel : les balises sémantiques header,
+nav, main, section et footer remplacent
+
+00:01:29.728 --> 00:01:33.912
+les div partout où l'énoncé les impose ;
+c'est un point facile.
+
+00:01:33.912 --> 00:01:39.226
+Première section : le tableau des tarifs.
+La première cellule fusionne les trois
+
+00:01:39.226 --> 00:01:41.484
+colonnes avec colspan égale trois.
+
+00:01:41.484 --> 00:01:46.133
+Ensuite, Sans abonnement et Abonné
+fusionnent chacun trois lignes avec
+
+00:01:46.133 --> 00:01:49.454
+rowspan égale trois : lente, rapide,
+ultra-rapide.
+
+00:01:49.454 --> 00:01:54.768
+Une ligne sur deux reçoit la classe gris :
+c'est elle que le CSS peindra, pas de
+
+00:01:54.768 --> 00:01:56.096
+sélecteur compliqué.
+
+00:01:56.096 --> 00:02:01.210
+Deuxième section : le formulaire de
+recherche, méthode get, action liste.php.
+
+00:02:01.210 --> 00:02:06.125
+On y trouve les cinq types de champs
+demandés : texte pour la ville, liste
+
+00:02:06.125 --> 00:02:09.845
+déroulante pour le type, deux boutons
+radio pour l'état,
+
+00:02:09.845 --> 00:02:14.627
+un champ number pour la puissance
+minimale, et une zone textarea pour la
+
+00:02:14.627 --> 00:02:15.225
+remarque.
+
+00:02:15.225 --> 00:02:20.405
+Vérifiez les noms des champs : ville,
+type, etat, pmin, remarque ; ce sont eux
+
+00:02:20.405 --> 00:02:21.800
+que la page PHP lira.
+
+00:02:22.349 --> 00:02:27.774
+La page reservation.html reprend les mêmes
+header, nav et footer que l'accueil : on
+
+00:02:27.774 --> 00:02:30.454
+copie la charpente, on change le contenu.
+
+00:02:30.454 --> 00:02:35.094
+Le formulaire a pour identifiant fr,
+l'attribut novalidate, et onsubmit
+
+00:02:35.094 --> 00:02:37.121
+retourne controler parenthèses.
+
+00:02:37.121 --> 00:02:42.349
+novalidate dit au navigateur : ne contrôle
+rien, c'est notre JavaScript qui s'en
+
+00:02:42.349 --> 00:02:42.807
+charge.
+
+00:02:42.807 --> 00:02:47.252
+Deux fieldset avec leur legend :
+Conducteur, puis Recharge. Rappel :
+
+00:02:47.252 --> 00:02:50.127
+fieldset groupe, legend lui donne son
+titre.
+
+00:02:50.127 --> 00:02:55.422
+Chaque champ a une étiquette label reliée
+par for, et l'identifiant imposé par le
+
+00:02:55.422 --> 00:03:00.651
+tableau de l'énoncé : nom, email, tel,
+immat, ville, type, date, heure, energie.
+
+00:03:00.651 --> 00:03:06.010
+La ville est reliée à une datalist de cinq
+villes ; le type est un select dont les
+
+00:03:06.010 --> 00:03:10.847
+valeurs zéro, un et deux serviront
+d'indices dans les tableaux JavaScript.
+
+00:03:10.847 --> 00:03:16.010
+Les deux boutons radio de la formule
+partagent le même name, formule, pour n'en
+
+00:03:16.010 --> 00:03:17.187
+cocher qu'un seul.
+
+00:03:17.187 --> 00:03:21.631
+La case des conditions déclenche
+activerBouton au clic ; les boutons
+
+00:03:21.631 --> 00:03:24.377
+valider et modifier commencent désactivés.
+
+00:03:24.377 --> 00:03:29.671
+Sous le formulaire, deux zones textarea en
+lecture seule : erreurs et resume, que
+
+00:03:29.671 --> 00:03:31.501
+seul le JavaScript remplira.
+
+00:03:31.501 --> 00:03:36.599
+À droite, la section d'identifiant droite
+accueille la vidéo, la case sourdine
+
+00:03:36.599 --> 00:03:41.632
+cochée, et l'audio sans source : les
+fichiers du dossier media arriveront par
+
+00:03:41.632 --> 00:03:42.155
+le code.
+
+00:03:42.155 --> 00:03:47.253
+Piège classique : un identifiant mal
+recopié, et getElementById ne trouve plus
+
+00:03:47.253 --> 00:03:51.240
+le champ ; recopiez le tableau de l'énoncé
+au caractère près.
+
+00:03:51.791 --> 00:03:56.251
+La feuille style.css commence vide dans
+les ressources : tout est à écrire, et
+
+00:03:56.251 --> 00:03:58.081
+l'énoncé impose ses contraintes.
+
+00:03:58.081 --> 00:04:02.542
+Des couleurs uniquement en hexadécimal :
+pas de rgb, pas de rgba. Ici, un vert
+
+00:04:02.542 --> 00:04:04.772
+profond, un jaune, et des fonds clairs.
+
+00:04:04.772 --> 00:04:09.232
+Trois familles de sélecteurs, comme
+demandé : la balise body pour la police et
+
+00:04:09.232 --> 00:04:10.147
+le fond de page,
+
+00:04:10.147 --> 00:04:14.779
+la classe point lien pour les liens du
+menu, et l'identifiant dièse titre pour la
+
+00:04:14.779 --> 00:04:15.694
+taille du titre.
+
+00:04:15.694 --> 00:04:20.269
+Le menu est horizontal grâce à float left
+sur les liens ; le nav reçoit overflow
+
+00:04:20.269 --> 00:04:22.271
+hidden pour contenir ses flottants.
+
+00:04:22.271 --> 00:04:26.731
+Au survol, deux point hover : le texte se
+souligne et le fond change, avec une
+
+00:04:26.731 --> 00:04:29.133
+transition de zéro virgule trois secondes.
+
+00:04:29.133 --> 00:04:33.765
+Rappel : le soulignement montre le survol
+même en noir et blanc ; ne misez jamais
+
+00:04:33.765 --> 00:04:34.909
+tout sur la couleur.
+
+00:04:34.909 --> 00:04:39.598
+Le tableau : border-collapse en collapse,
+bordures d'un pixel, en-têtes colorées à
+
+00:04:39.598 --> 00:04:42.457
+texte blanc, et la classe gris une ligne
+sur deux.
+
+00:04:42.457 --> 00:04:46.803
+Le formulaire : fieldset et champs
+arrondis avec border-radius, ombre portée
+
+00:04:46.803 --> 00:04:49.720
+box-shadow, et au focus un contour de
+trois pixels.
+
+00:04:49.720 --> 00:04:54.294
+La mise en page de reservation : gauche
+flotte à gauche avec soixante pour cent,
+
+00:04:54.294 --> 00:04:57.154
+droite flotte à droite avec trente-sept
+pour cent,
+
+00:04:57.154 --> 00:05:01.557
+la vidéo occupe toute sa section, et le
+footer passe dessous avec clear both.
+
+00:05:01.557 --> 00:05:06.303
+Enfin, la règle média max-width six cents
+pixels : plus aucun flottement, les liens
+
+00:05:06.303 --> 00:05:08.705
+et les sections prennent toute la largeur.
+
+00:05:09.255 --> 00:05:13.391
+Partie 2, JavaScript, dans le fichier
+externe controle.js, lié à
+
+00:05:13.391 --> 00:05:15.846
+reservation.html par la balise script.
+
+00:05:15.846 --> 00:05:21.015
+Question 1 : les tableaux de données,
+déclarés avec des crochets, jamais remplis
+
+00:05:21.015 --> 00:05:21.662
+avec push.
+
+00:05:21.662 --> 00:05:26.702
+jours et mois pour écrire les dates en
+lettres ; types, tarifs et tarifsAbonne
+
+00:05:26.702 --> 00:05:31.677
+pour les trois bornes ; puissances et
+videos dans le même ordre ; champs pour
+
+00:05:31.677 --> 00:05:33.228
+les zones à verrouiller.
+
+00:05:33.228 --> 00:05:38.462
+L'ordre compte : l'indice du select, zéro,
+un ou deux, choisit la ligne de chaque
+
+00:05:38.462 --> 00:05:38.979
+tableau.
+
+00:05:38.979 --> 00:05:44.084
+Question 2 : estVide teste si la chaîne,
+une fois trim appliqué, est égale à la
+
+00:05:44.084 --> 00:05:44.859
+chaîne vide.
+
+00:05:44.859 --> 00:05:50.158
+supprimerEspaces boucle avec while : tant
+que indexOf trouve un espace, replace le
+
+00:05:50.158 --> 00:05:53.259
+retire ; on répète jusqu'à disparition
+complète.
+
+00:05:53.259 --> 00:05:58.623
+Question 3 : construireChaine fabrique une
+chaîne à partir des codes de caractères,
+
+00:05:58.623 --> 00:06:01.530
+avec String.fromCharCode dans une boucle
+for.
+
+00:06:01.530 --> 00:06:06.635
+De quarante-huit à cinquante-sept, on
+obtient les dix chiffres, de zéro à neuf.
+
+00:06:06.635 --> 00:06:12.063
+tousChiffres s'en sert : chaîne non vide,
+et chaque caractère, extrait par substring
+
+00:06:12.063 --> 00:06:15.100
+de i à i plus un, doit appartenir aux
+chiffres.
+
+00:06:15.100 --> 00:06:19.429
+C'est ici que l'annexe de l'énoncé
+travaille pour vous : elle liste
+
+00:06:19.429 --> 00:06:23.888
+substring, indexOf et fromCharCode, et
+elle interdit split et charAt.
+
+00:06:23.888 --> 00:06:28.670
+Rappel : les fonctions de vérification
+reçoivent la valeur en paramètre et
+
+00:06:28.670 --> 00:06:33.193
+retournent true ou false ; elles ne lisent
+jamais la page directement.
+
+00:06:33.743 --> 00:06:38.241
+Questions 4 à 6 : les trois contrôles de
+format, qui réutilisent les briques
+
+00:06:38.241 --> 00:06:38.951
+précédentes.
+
+00:06:38.951 --> 00:06:43.331
+verifierTelephone supprime d'abord les
+espaces, puis exige exactement huit
+
+00:06:43.331 --> 00:06:47.710
+chiffres, dont le premier appartient à la
+chaîne deux, quatre, cinq, neuf.
+
+00:06:47.710 --> 00:06:51.439
+Testez avec l'énoncé :
+quatre-vingt-dix-huit, cent vingt-trois,
+
+00:06:51.439 --> 00:06:56.055
+quatre cent cinquante-six donne vrai ; un
+numéro commençant par un donne faux.
+
+00:06:56.055 --> 00:07:00.375
+verifierEmail raisonne avec des
+positions : a est l'indexOf de l'arobase,
+
+00:07:00.375 --> 00:07:02.387
+p le lastIndexOf du dernier point.
+
+00:07:02.387 --> 00:07:07.063
+Aucun espace ; un seul arobase, pas en
+première position ; un point après, avec
+
+00:07:07.063 --> 00:07:11.975
+au moins un caractère entre les deux ; et
+au moins deux caractères après le dernier
+
+00:07:11.975 --> 00:07:12.330
+point.
+
+00:07:12.330 --> 00:07:16.946
+ali arobase mail point tn passe ; ali
+arobase mail échoue, car il n'y a pas de
+
+00:07:16.946 --> 00:07:18.248
+point après l'arobase.
+
+00:07:18.248 --> 00:07:22.805
+verifierImmat découpe le format cent
+vingt-trois, TUN, quatre mille cinq cent
+
+00:07:22.805 --> 00:07:23.634
+soixante-sept.
+
+00:07:23.634 --> 00:07:28.546
+Le premier espace par indexOf, le dernier
+par lastIndexOf ; trois morceaux extraits
+
+00:07:28.546 --> 00:07:31.209
+par substring : le numéro, la série,
+l'ordre.
+
+00:07:31.209 --> 00:07:36.121
+La série, mise en majuscules, doit valoir
+TUN : les minuscules sont donc acceptées.
+
+00:07:36.121 --> 00:07:40.560
+Le numéro compte un à trois chiffres,
+l'ordre un à quatre ; mille deux cent
+
+00:07:40.560 --> 00:07:44.289
+trente-quatre TUN échoue, car le premier
+morceau est trop long.
+
+00:07:44.289 --> 00:07:49.201
+Rappel de méthode : on ne contrôle jamais
+un format d'un bloc ; on découpe, puis on
+
+00:07:49.201 --> 00:07:52.515
+contrôle chaque morceau avec les fonctions
+déjà écrites.
+
+00:07:53.065 --> 00:07:55.614
+Questions 7 à 9 : les dates et les
+calculs.
+
+00:07:55.614 --> 00:08:00.415
+creerDate reçoit la valeur du champ date,
+au format année, mois, jour séparés par
+
+00:08:00.415 --> 00:08:01.067
+des tirets.
+
+00:08:01.067 --> 00:08:05.810
+Elle découpe avec substring, convertit
+avec parseInt, puis construit new Date de
+
+00:08:05.810 --> 00:08:06.817
+a, m moins un, j.
+
+00:08:06.817 --> 00:08:11.737
+Le piège : JavaScript numérote les mois de
+zéro à onze ; sans le moins un, tout est
+
+00:08:11.737 --> 00:08:12.152
+décalé.
+
+00:08:12.152 --> 00:08:16.894
+Ensuite, on revérifie : si getFullYear,
+getMonth et getDate ne redonnent pas les
+
+00:08:16.894 --> 00:08:19.028
+mêmes nombres, la date n'existe pas.
+
+00:08:19.028 --> 00:08:23.830
+Le trente et un février devient le trois
+mars dans le calendrier ; la comparaison
+
+00:08:23.830 --> 00:08:26.260
+le démasque et la fonction retourne null.
+
+00:08:26.260 --> 00:08:30.587
+ecartJours mesure la distance à
+aujourd'hui en millisecondes, divisée par
+
+00:08:30.587 --> 00:08:34.737
+quatre-vingt-six millions quatre cent
+mille, arrondie avec Math.round.
+
+00:08:34.737 --> 00:08:39.479
+verifierDate exige alors un écart entre
+zéro et trente jours : ni passé, ni trop
+
+00:08:39.479 --> 00:08:39.775
+loin.
+
+00:08:39.775 --> 00:08:44.577
+numeroJour relit le toString de la date,
+qui commence par le jour anglais ; on le
+
+00:08:44.577 --> 00:08:48.429
+retrouve dans la chaîne des sept
+abréviations, divisée par trois.
+
+00:08:48.429 --> 00:08:53.468
+verifierHeure découpe heures et minutes et
+borne le service entre six heures et vingt
+
+00:08:53.468 --> 00:08:55.187
+et une heures cinquante-neuf.
+
+00:08:55.187 --> 00:08:59.633
+Question 9 : calculerCout multiplie
+énergie par tarif, arrondi au centime ;
+
+00:08:59.633 --> 00:09:04.138
+calculerDuree divise par la puissance, en
+minutes, arrondi au supérieur avec
+
+00:09:04.138 --> 00:09:04.731
+Math.ceil.
+
+00:09:04.731 --> 00:09:08.702
+Avec les valeurs de l'énoncé : trente
+kilowattheures à zéro virgule
+
+00:09:08.702 --> 00:09:12.911
+cinquante-cinq donnent seize dinars
+cinquante ; à vingt-deux kilowatts,
+
+00:09:12.911 --> 00:09:14.452
+quatre-vingt-deux minutes.
+
+00:09:15.002 --> 00:09:20.052
+Questions 10 et 11 : le lien entre le code
+et la page, uniquement par les attributs
+
+00:09:20.052 --> 00:09:23.764
+autorisés : value, checked, disabled,
+readOnly, src et muted.
+
+00:09:23.764 --> 00:09:28.754
+activerBouton lit la case cgu : le bouton
+valider est désactivé tant qu'elle n'est
+
+00:09:28.754 --> 00:09:29.423
+pas cochée.
+
+00:09:29.423 --> 00:09:34.534
+changerVideo reçoit l'indice du select et
+change le src de la vidéo grâce au tableau
+
+00:09:34.534 --> 00:09:34.960
+videos.
+
+00:09:34.960 --> 00:09:39.342
+couperSon recopie l'état de la case
+sourdine dans le muted de la vidéo ;
+
+00:09:39.342 --> 00:09:43.844
+jouerSon change le src de l'audio, qui
+démarre tout seul grâce à autoplay.
+
+00:09:43.844 --> 00:09:48.469
+verrouiller parcourt le tableau champs
+avec une boucle for : readOnly reçoit
+
+00:09:48.469 --> 00:09:51.998
+l'état demandé, valider et modifier
+échangent leurs rôles.
+
+00:09:51.998 --> 00:09:57.049
+afficherErreurs construit une ligne Erreur
+deux-points par message, et l'écrit dans
+
+00:09:57.049 --> 00:09:59.422
+le value de la zone reçue en paramètre.
+
+00:09:59.422 --> 00:10:03.803
+controler orchestre tout : il lit les
+champs, parseFloat pour l'énergie,
+
+00:10:03.803 --> 00:10:07.089
+parseInt pour le type, checked pour la
+formule abonné.
+
+00:10:07.089 --> 00:10:12.017
+Chaque échec ajoute un message dans le
+tableau erreurs, rangé par erreurs crochet
+
+00:10:12.017 --> 00:10:13.295
+erreurs point length.
+
+00:10:13.295 --> 00:10:18.346
+S'il y a des erreurs : on les affiche, on
+efface le résumé, et on joue erreur point
+
+00:10:18.346 --> 00:10:18.589
+wav.
+
+00:10:18.589 --> 00:10:23.640
+Sinon, on compose le résumé : le jour en
+lettres grâce à numeroJour et aux tableaux
+
+00:10:23.640 --> 00:10:27.169
+jours et mois, getYear plus mille neuf
+cents pour l'année,
+
+00:10:27.169 --> 00:10:31.246
+le coût avec toFixed deux, la durée
+estimée ; puis ok point wav, et
+
+00:10:31.246 --> 00:10:33.436
+verrouiller true fige le formulaire.
+
+00:10:33.436 --> 00:10:38.365
+Et controler retourne toujours false : le
+formulaire ne part jamais, tout se joue
+
+00:10:38.365 --> 00:10:39.156
+dans la page.
+
+00:10:39.706 --> 00:10:45.223
+Partie 3, SQL. On importe d'abord recharge
+point sql : la base recharge existe, avec
+
+00:10:45.223 --> 00:10:48.901
+typeborne et ses trois tarifs, et borne
+avec dix lignes.
+
+00:10:48.901 --> 00:10:54.417
+Question 1, langage de définition : créer
+la table recharge, qui enregistrera chaque
+
+00:10:54.417 --> 00:10:55.665
+recharge effectuée.
+
+00:10:55.665 --> 00:11:01.051
+idrec, clé primaire en auto-incrément ;
+idborne, clé étrangère vers borne ; immat,
+
+00:11:01.051 --> 00:11:03.481
+texte de quinze caractères, non nul ;
+
+00:11:03.481 --> 00:11:08.669
+daterec, une date non nulle ; et kwh,
+décimal de cinq chiffres dont un après la
+
+00:11:08.669 --> 00:11:09.195
+virgule.
+
+00:11:09.195 --> 00:11:14.514
+Rappel : la clé étrangère se déclare sur
+idborne, et elle référence idborne de la
+
+00:11:14.514 --> 00:11:19.046
+table borne ; les types se choisissent
+d'après les données à stocker.
+
+00:11:19.046 --> 00:11:24.234
+Question 2 : ALTER TABLE borne ajoute la
+colonne etat, texte de quinze, avec la
+
+00:11:24.234 --> 00:11:26.927
+valeur par défaut libre entre guillemets.
+
+00:11:26.927 --> 00:11:32.115
+Toutes les bornes existantes deviennent
+donc libres d'un coup, sans mise à jour
+
+00:11:32.115 --> 00:11:33.166
+ligne par ligne.
+
+00:11:33.166 --> 00:11:38.617
+Question 3 : ALTER TABLE recharge ajoute
+la contrainte CHECK, kwh supérieur à zéro.
+
+00:11:38.617 --> 00:11:43.674
+Une énergie négative ou nulle sera
+désormais refusée par le serveur lui-même.
+
+00:11:43.674 --> 00:11:49.060
+Attention à l'ordre : la contrainte sur
+kwh suppose que la table recharge existe ;
+
+00:11:49.060 --> 00:11:52.081
+les questions se suivent, ne les inversez
+pas.
+
+00:11:52.631 --> 00:11:55.325
+Le langage de manipulation prend le
+relais.
+
+00:11:55.325 --> 00:12:00.526
+Question 4 : INSERT INTO recharge insère
+les sept recharges du tableau de l'énoncé,
+
+00:12:00.526 --> 00:12:02.030
+en nommant les colonnes.
+
+00:12:02.030 --> 00:12:06.479
+La dernière recharge est en cours : son
+kwh vaut NULL, le mot-clé, sans
+
+00:12:06.479 --> 00:12:07.168
+guillemets.
+
+00:12:07.168 --> 00:12:12.181
+Question 5 : UPDATE borne met l'état à
+hors service pour toutes les bornes de la
+
+00:12:12.181 --> 00:12:13.058
+ville de Sfax.
+
+00:12:13.058 --> 00:12:17.632
+Le WHERE ville égale Sfax, entre
+guillemets, limite la portée : sans lui,
+
+00:12:17.632 --> 00:12:19.637
+toutes les bornes basculeraient.
+
+00:12:19.637 --> 00:12:24.211
+Question 6 : DELETE FROM recharge supprime
+les recharges de moins de cinq
+
+00:12:24.211 --> 00:12:28.033
+kilowattheures : la recharge de trois
+virgule deux disparaît.
+
+00:12:28.033 --> 00:12:33.234
+Rappel fin : la recharge en cours survit,
+car comparer NULL à cinq ne donne ni vrai
+
+00:12:33.234 --> 00:12:35.740
+ni faux ; elle n'est donc pas supprimée.
+
+00:12:35.740 --> 00:12:40.690
+Question 7 : la requête de synthèse. On
+relie borne et recharge sur idborne, on
+
+00:12:40.690 --> 00:12:45.452
+groupe par borne, et HAVING ne garde que
+les groupes de plus d'une recharge.
+
+00:12:45.452 --> 00:12:49.337
+On affiche le nom, le nombre de recharges
+et la somme des kwh.
+
+00:12:49.337 --> 00:12:54.162
+Résultat avec les données fournies :
+Aéroport Tunis-Carthage, deux recharges,
+
+00:12:54.162 --> 00:12:58.423
+soixante-trois virgule quatre ; Autoroute
+A1 Sousse, deux recharges,
+
+00:12:58.423 --> 00:12:59.801
+quatre-vingt-dix-sept.
+
+00:12:59.801 --> 00:13:04.939
+Retenez la différence : WHERE filtre les
+lignes avant le groupe, HAVING filtre les
+
+00:13:04.939 --> 00:13:06.631
+groupes après COUNT et SUM.
+
+00:13:07.181 --> 00:13:08.781
+Bilan de ces trois parties.
+
+00:13:08.781 --> 00:13:13.522
+En HTML : la structure sémantique d'abord,
+les identifiants imposés au caractère
+
+00:13:13.522 --> 00:13:16.544
+près, et les fusions colspan et rowspan du
+tableau.
+
+00:13:16.544 --> 00:13:21.284
+En CSS : float pour aligner, la classe
+gris plutôt qu'un sélecteur interdit, des
+
+00:13:21.284 --> 00:13:25.551
+couleurs en hexadécimal, et le
+soulignement qui survit au noir et blanc.
+
+00:13:25.551 --> 00:13:29.639
+En JavaScript : des fonctions de
+vérification pures, paramétrées, qui
+
+00:13:29.639 --> 00:13:34.321
+découpent avec substring et indexOf ;
+jamais split, jamais charAt, jamais push.
+
+00:13:34.321 --> 00:13:38.884
+En SQL : définir avant de manipuler,
+nommer les colonnes dans les insertions,
+
+00:13:38.884 --> 00:13:42.557
+et ne jamais oublier le WHERE d'un UPDATE
+ou d'un DELETE FROM.
+
+00:13:42.557 --> 00:13:47.061
+Et partout, le même réflexe : relire
+l'annexe de l'énoncé avant d'écrire une
+
+00:13:47.061 --> 00:13:50.024
+fonction ; c'est elle qui dit ce qui est
+autorisé.
+
+00:13:50.024 --> 00:13:55.001
+Entraînez-vous avec les tests publiés dans
+le sujet : chaque fonction a son résultat
+
+00:13:55.001 --> 00:13:56.898
+attendu, vérifiez-les un par un.
+
+00:13:56.898 --> 00:14:01.579
+Il nous reste la quatrième partie, la plus
+lourde : les dix points du PHP, avec
+
+00:14:01.579 --> 00:14:04.542
+connexion.php, ajout.php, liste.php et
+detail.php.
+
+00:14:04.542 --> 00:14:09.342
+Vous trouverez la suite de la correction
+de la partie PHP dans la vidéo suivante.
+
+00:14:09.342 --> 00:14:12.423
+Bon travail, et à tout de suite dans la
+capsule PHP.

@@ -225,9 +225,9 @@ test('la capsule est dans le paquet hors-ligne et versionnée', () => {
   assert.ok(sw.includes(`"./assets/videos/DateJS-v565.mp4"`), 'MP4 hors-ligne');
   assert.ok(sw.includes(`"./assets/subtitles/DateJS-fr-v565.vtt"`), 'VTT hors-ligne');
   /* v573 : l'accueil et le livre connecté repartent au lot « 3ème SI 2026 ». */
-  const REV_PAGES = { './index.html': 'retrait-display-v628', './cours/javascript.html': 'cours-sti-v595',
-    './cours/php.html': 'cours-sti-v595', './assets/js/app.js': 'retrait-display-v628', './assets/js/protection.js': 'tp6-detail-v618',
-    './assets/js/admin-vues-videos.js': 'tp6-capsule-v616' };
+  const REV_PAGES = { './index.html': 'capsule-recharge-projet-v712', './cours/javascript.html': 'capsule-recharge-projet-v712',
+    './cours/php.html': 'capsule-recharge-projet-v712', './assets/js/app.js': 'capsule-recharge-projet-v712', './assets/js/protection.js': 'capsule-recharge-projet-v712',
+    './assets/js/admin-vues-videos.js': 'capsule-recharge-projet-v712', './assets/js/lecteur-commun.js': 'capsule-recharge-projet-v712' };
   const attendu = (page) => REV_PAGES[page] || 'cours-sti-v578';
   for (const page of ['./index.html', './cours/javascript.html', './assets/js/app.js',
     './assets/js/protection.js', './assets/js/lecteur-commun.js',
@@ -240,8 +240,8 @@ test('les totaux de l’accueil et du catalogue suivent', () => {
   const liste = catalogue();
   const index = lire('index.html');
   const js = liste.filter((v) => (v.matieres || [v.matiere]).includes('javascript')).length;
-  assert.equal(liste.length, 32, 'trente-deux capsules');
-  assert.equal(js, 8, 'huit capsules JavaScript');
+  assert.equal(liste.length, 33, 'trente-trois capsules');
+  assert.equal(js, 9, 'neuf capsules JavaScript');
   assert.ok(index.includes(`data-video-filter="all">Toutes (${liste.length})</button>`));
   assert.ok(index.includes(`<span id="videosTotalNombre">${liste.length}</span>`));
   assert.ok(index.includes(`data-video-filter="javascript">JS (${js})</button>`));

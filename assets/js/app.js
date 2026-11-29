@@ -672,6 +672,26 @@
       codeApercu: "$req = $req . \" AND b.idtype=\" . $_GET['type'];"
     },
     {
+      /* v712 : capsule de correction des parties 1 à 3 du projet pratique
+         Recharge Véhicule électrique (Similaire Bac Pratique, 4ᵉ SI) —
+         index.html et reservation.html (HTML5), style.css (CSS3 float),
+         controle.js (JavaScript) et les sept requêtes SQL, code révélé
+         ligne par ligne avec voix off ; la partie PHP est dans la capsule
+         capsule-recharge-php. */
+      id: "capsule-recharge-projet",
+      matiere: "javascript",
+      nomMatiere: "JavaScript",
+      badgeClasse: "badge-javascript",
+      couleur: "#fbbf24",
+      titre: "Recharge Véhicule électrique — correction HTML5/CSS3, JavaScript et SQL (projet pratique)",
+      dureeTexte: "14:14",
+      reserve4si: true,
+      srcPrincipal: "assets/videos/capsule-correction-recharge-projet-v712.mp4",
+      srcSecours: "assets/videos/capsule-correction-recharge-projet-v712.mp4",
+      urlCours: "cours/php.html#videos",
+      codeApercu: "SELECT nomborne, COUNT(*), SUM(kwh) ... HAVING COUNT(*) > 1"
+    },
+    {
       /* v707 : capsule de l'exercice de synthèse n°2 du cours PHP
          « Recharge voiture électrique » (base station) — le contenu visé
          du nœud : envoi par formulaire et par lien hypertexte, chaînes,
@@ -1195,7 +1215,7 @@
   /* v550 : les capsules pédagogiques portent un liseré propre et chaque carte
      reçoit un effet de survol différent. L'indice est tiré de l'identifiant :
      stable d'un chargement à l'autre. */
-  var CAPSULES_VIDEO = { "boucle-pour": true, "console-variables": true, "php-variables": true, "fonctions-chaine": true, "date-js": true, "php-chaines": true, "sql-tp6-mission-cinema": true, "sql-serie7-capsule": true, "capsule-club-web": true, "capsule-biblio-liste": true, "capsule-recharge-php": true, "capsule-recharge-voiture": true };
+  var CAPSULES_VIDEO = { "boucle-pour": true, "console-variables": true, "php-variables": true, "fonctions-chaine": true, "date-js": true, "php-chaines": true, "sql-tp6-mission-cinema": true, "sql-serie7-capsule": true, "capsule-club-web": true, "capsule-biblio-liste": true, "capsule-recharge-php": true, "capsule-recharge-voiture": true, "capsule-recharge-projet": true };
   function estCapsuleVideo(v) {
     var cle = String((v && v.id) || "");
     if (CAPSULES_VIDEO[cle]) return true;

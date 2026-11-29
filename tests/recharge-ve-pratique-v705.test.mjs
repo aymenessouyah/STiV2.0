@@ -90,10 +90,10 @@ test('le sujet Recharge VE porte la catégorie Similaire Bac Pratique sur toutes
      révision du projet (6 h / 30 points, partie JavaScript ajoutée). */
   const sw = read('sw.js');
   for (const page of ['./cours/sql.html', './cours/javascript.html'])
-    assert.ok(sw.includes(`{ url: "${page}", revision: "recharge-ve-projet-v710"`), page);
+    assert.ok(sw.includes(`{ url: "${page}", revision: "capsule-recharge-projet-v712"`), page);
   for (const page of ['./exercices/series-exercices.html'])
-    assert.ok(sw.includes(`{ url: "${page}", revision: "recharge-ve-projet-v710"`), page);
+    assert.ok(sw.includes(`{ url: "${page}", revision: "capsule-recharge-projet-v712"`), page);
   for (const page of ['./index.html', './cours/php.html'])
-    assert.ok(sw.includes(`{ url: "${page}", revision: "recharge-ve-projet-v710"`), page);
-  assert.match(sw, /var VERSION_PUBLIEE = "v711";/);
+    assert.ok(sw.includes(`{ url: "${page}", revision: "capsule-recharge-projet-v712"`), page);
+  assert.match(sw, /var VERSION_PUBLIEE = "v712";/);
 });

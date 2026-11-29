@@ -162,7 +162,7 @@ test('vidéo Validation Nom & Prénom : déplacée dans assets/videos et intégr
 
   const indexHtml = read('index.html');
   /* v564 : sept vidéos JavaScript depuis la capsule des chaînes. */
-  assert.match(indexHtml, /data-video-filter="javascript">JS [(]8[)]</);
+  assert.match(indexHtml, /data-video-filter="javascript">JS [(]9[)]</);
   assert.match(indexHtml, /🎥 4 vidéos &amp; 🔊 audio/);
   assert.match(indexHtml, /href="cours\/javascript\.html#videos">🎥 3 Vidéos</);
 

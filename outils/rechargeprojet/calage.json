@@ -1,0 +1,30 @@
+{
+  "durees": {
+    "ouverture": 60.082,
+    "html_index": 79.968,
+    "html_reservation": 88.891,
+    "css3": 76.914,
+    "js_chaines": 83.938,
+    "js_controles": 78.772,
+    "js_dates": 81.387,
+    "js_page": 84.154,
+    "sql_ldd": 72.375,
+    "sql_lmd": 74.0,
+    "bilan": 65.242
+  },
+  "debuts": {
+    "ouverture": 1.2,
+    "html_index": 61.832,
+    "html_reservation": 142.349,
+    "css3": 231.791,
+    "js_chaines": 309.255,
+    "js_controles": 393.743,
+    "js_dates": 473.065,
+    "js_page": 555.002,
+    "sql_ldd": 639.706,
+    "sql_lmd": 712.631,
+    "bilan": 787.181
+  },
+  "total": 854.223,
+  "debit": 16.4
+}
