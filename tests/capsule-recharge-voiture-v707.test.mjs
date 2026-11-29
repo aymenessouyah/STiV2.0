@@ -91,18 +91,20 @@ test('la capsule Recharge voiture remplace le « vidéo à venir » du chapitre 
   assert.ok(cours.includes(`../${MP4}`));
 
   const sw = read('sw.js');
-  assert.match(sw, /var VERSION_PUBLIEE = "v711";/);
+  assert.match(sw, /var VERSION_PUBLIEE = "v712";/);
   for (const chemin of [`./${MP4}`, `./${VTT}`])
     assert.ok(sw.includes(`"${chemin}"`), chemin);
   /* v708 : les libellés distinguent les deux capsules ; v709 : les pages dont
      la carte Bac Pratique est épurée repartent avec leur propre révision. */
   for (const page of ['./index.html', './cours/php.html'])
-    assert.ok(sw.includes(`{ url: "${page}", revision: "recharge-ve-projet-v710"`), page);
+    assert.ok(sw.includes(`{ url: "${page}", revision: "capsule-recharge-projet-v712"`), page);
   for (const page of ['./assets/js/app.js', './assets/js/lecteur-commun.js'])
-    assert.ok(sw.includes(`{ url: "${page}", revision: "distinction-recharge-v708"`), page);
-  for (const page of ['./assets/js/protection.js', './assets/js/admin.js',
-                      './assets/js/admin-vues-videos.js'])
-    assert.ok(sw.includes(`{ url: "${page}", revision: "capsule-recharge-voiture-v707"`), page);
+    assert.ok(sw.includes(`{ url: "${page}", revision: "capsule-recharge-projet-v712"`), page);
+  /* v712 : protection.js, admin.js et admin-vues-videos.js repartent avec
+     la capsule des parties 1 à 3 (inscrite aussi aux catalogues admin). */
+  assert.ok(sw.includes('{ url: "./assets/js/protection.js", revision: "capsule-recharge-projet-v712"'));
+  for (const page of ['./assets/js/admin.js', './assets/js/admin-vues-videos.js'])
+    assert.ok(sw.includes(`{ url: "${page}", revision: "capsule-recharge-projet-v712"`), page);
 
   const manifest = JSON.parse(read('offline-complete-manifest.json'));
   for (const chemin of [MP4, VTT])

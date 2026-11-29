@@ -33,6 +33,7 @@
     'capsule-club-web': ['css3','Club Web animé — correction du mini-projet (Synthèse)'],
     'capsule-biblio-liste': ['php','Bibliothèque du lycée — correction de liste.php'],
     'capsule-recharge-php': ['php','Recharge Véhicule électrique — les quatre pages PHP du corrigé (TP pratique)'],
+    'capsule-recharge-projet': ['javascript','Recharge Véhicule électrique — correction HTML5/CSS3, JavaScript et SQL (projet pratique)'],
     'capsule-recharge-voiture': ['php','Recharge voiture électrique — Synthèse PHP n°2 (cours)']
   };
   function slugPour(valeur) {
@@ -45,7 +46,7 @@
     return s;
   }
   function autorise(slug) {
-    return !(/^php-/.test(slug) || /^sql-serie[45]$/.test(slug) || slug === 'sql-tp6-mission-cinema' || slug === 'sql-serie7-capsule' || slug === 'capsule-biblio-liste' || slug === 'capsule-recharge-php' || slug === 'capsule-recharge-voiture') ||
+    return !(/^php-/.test(slug) || /^sql-serie[45]$/.test(slug) || slug === 'sql-tp6-mission-cinema' || slug === 'sql-serie7-capsule' || slug === 'capsule-biblio-liste' || slug === 'capsule-recharge-php' || slug === 'capsule-recharge-voiture' || slug === 'capsule-recharge-projet') ||
       document.documentElement.classList.contains('sti-4si-autorise');
   }
   function sauvegarder(terminee) {

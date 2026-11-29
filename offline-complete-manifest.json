@@ -1,10 +1,10 @@
 {
   "version": "v582-sti-atelier-v386",
-  "versionPubliee": "v711",
-  "generatedAt": "2026-11-28T20:20:48Z",
+  "versionPubliee": "v712",
+  "generatedAt": "2026-11-29T09:44:58Z",
   "scope": "installation-complete-windows-sans-doublons-de-casse",
-  "totalFiles": 837,
-  "totalBytes": 1581709453,
+  "totalFiles": 839,
+  "totalBytes": 1632137934,
   "files": [
     {
       "path": "404.html",
@@ -743,13 +743,13 @@
     },
     {
       "path": "assets/js/admin-vues-videos.js",
-      "bytes": 34172,
-      "gitSha": "95817502f1e9a60846234377ce40082e98a98346"
+      "bytes": 34303,
+      "gitSha": "3e082dda49c466ef36ea77bb7362a1f50d315f6d"
     },
     {
       "path": "assets/js/admin.js",
-      "bytes": 829485,
-      "gitSha": "81700b5aee0d5b128253a10efdf637248c439109"
+      "bytes": 829600,
+      "gitSha": "8be93c4f38b5c07ced349bed258d7c60ce761983"
     },
     {
       "path": "assets/js/analytique.js",
@@ -758,8 +758,8 @@
     },
     {
       "path": "assets/js/app.js",
-      "bytes": 140297,
-      "gitSha": "f38cf33f8a83a1d4dd003e6c74544492778f71a6"
+      "bytes": 141360,
+      "gitSha": "883d7396ec9567bca25f1ef8b0ae0696ce17cc6a"
     },
     {
       "path": "assets/js/appel-quiz.js",
@@ -863,8 +863,8 @@
     },
     {
       "path": "assets/js/lecteur-commun.js",
-      "bytes": 15402,
-      "gitSha": "9ed56892fa53122d3fb1b975077eeb68af8028db"
+      "bytes": 15583,
+      "gitSha": "00e1d66e53006306c5b043788d65b4b2a5d604e8"
     },
     {
       "path": "assets/js/mobile-nav.js",
@@ -923,8 +923,8 @@
     },
     {
       "path": "assets/js/protection.js",
-      "bytes": 268373,
-      "gitSha": "d3a8653d2a3ae69eae40a565f90b4a5b7d0b9474"
+      "bytes": 271399,
+      "gitSha": "1f55b825a37d151e630e6ca98e7c964b995fcbdf"
     },
     {
       "path": "assets/js/quiz-admin.js",
@@ -1172,6 +1172,11 @@
       "gitSha": "5b597f24653ff09566fd3fab7f06f44f5bc28a76"
     },
     {
+      "path": "assets/subtitles/RechargeProjet-fr-v712.vtt",
+      "bytes": 21551,
+      "gitSha": "73d2027e09caa7b35e4697445893d71ec9bb5f92"
+    },
+    {
       "path": "assets/subtitles/RechargeVoiture-fr-v707.vtt",
       "bytes": 18161,
       "gitSha": "f4f81b39dae585fb77a8b26b7f2fcc42800b478b"
@@ -1290,6 +1295,11 @@
       "path": "assets/videos/capsule-correction-recharge-php-v706.mp4",
       "bytes": 39798576,
       "gitSha": "5391ca778c2a1e49dfb994f2df8836f12d4821f3"
+    },
+    {
+      "path": "assets/videos/capsule-correction-recharge-projet-v712.mp4",
+      "bytes": 50400884,
+      "gitSha": "b483f77e1edcfc3ec66f184215b41359de51908b"
     },
     {
       "path": "assets/videos/capsule-synthese-recharge-voiture-v707.mp4",
@@ -1493,8 +1503,8 @@
     },
     {
       "path": "cours/javascript.html",
-      "bytes": 148760,
-      "gitSha": "9e16d31aab2e3005840fed9457ba2146cb430b5c"
+      "bytes": 148963,
+      "gitSha": "15036e1b51f892fcb593575c644f11e7338e964c"
     },
     {
       "path": "cours/php-mysqli.html",
@@ -1503,8 +1513,8 @@
     },
     {
       "path": "cours/php.html",
-      "bytes": 216587,
-      "gitSha": "617f51dc761ee1225ea80251fe840f36156a0b45"
+      "bytes": 216790,
+      "gitSha": "c3f1aa7f62cc3eb28c0bce5b97293e6ce6cb171b"
     },
     {
       "path": "cours/sql-bases-ldd-lmd-lcd.html",
@@ -1523,8 +1533,8 @@
     },
     {
       "path": "cours/sql.html",
-      "bytes": 154915,
-      "gitSha": "0a5a3be47634083cdcd9cc5e0f2f4a7421df7e0f"
+      "bytes": 155118,
+      "gitSha": "33d31f315ec47150e7af7090f326013b8eeea1fe"
     },
     {
       "path": "cours/systemes-technologies-internet.html",
@@ -3303,8 +3313,8 @@
     },
     {
       "path": "exercices/series-exercices.html",
-      "bytes": 118014,
-      "gitSha": "f360bec8875e40d1ffaf6591954c3055aa2bd48f"
+      "bytes": 118596,
+      "gitSha": "044d7e48af000a2ca9f58fb68e4349cff2dfd99e"
     },
     {
       "path": "exercices/sql/CommentConstruireunerequêteSQL.html",
@@ -3578,8 +3588,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 74681,
-      "gitSha": "73676041c0187dc2f0fd3b8215c4e887ab659e38"
+      "bytes": 74876,
+      "gitSha": "53a3e4705c5399c3a66f238d4a42db3346b6a7ae"
     },
     {
       "path": "livre-smart.html",
@@ -4188,8 +4198,8 @@
     },
     {
       "path": "sw.js",
-      "bytes": 120546,
-      "gitSha": "7a1df8786fb723f6e4ccfaae06bccf8bc4bb766c"
+      "bytes": 120690,
+      "gitSha": "cd4fdb648c61e0c982fd5741e28983a64b648a9d"
     }
   ]
 }

@@ -55,8 +55,8 @@ test('v709 : la capsule 12:01 reste disponible à sa place dans le cours', () =>
   assert.ok(bloc.includes(MP4_NOUVEAU));
 
   const sw = read('sw.js');
-  assert.match(sw, /var VERSION_PUBLIEE = "v711";/);
+  assert.match(sw, /var VERSION_PUBLIEE = "v712";/);
   for (const page of ['./cours/php.html', './index.html', './exercices/series-exercices.html'])
-    assert.ok(sw.includes(`{ url: "${page}", revision: "recharge-ve-projet-v710"`), page);
+    assert.ok(sw.includes(`{ url: "${page}", revision: "capsule-recharge-projet-v712"`), page);
   assert.ok(sw.includes(`"./assets/videos/${MP4_NOUVEAU}"`), 'MP4 12:01 toujours livré hors-ligne');
 });

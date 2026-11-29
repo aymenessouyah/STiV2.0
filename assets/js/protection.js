@@ -1585,6 +1585,19 @@
         { t: 524.080, short: "9 · detail.php — l'historique, l'ancienneté et le montant", label: "8:44 · 9 · detail.php — l'historique, l'ancienneté et le montant" },
         { t: 586.499, short: "10 · Bilan — la méthode à emporter au Bac pratique", label: "9:46 · 10 · Bilan — la méthode à emporter au Bac pratique" }
       ];
+      STI_CHAPITRES_MEDIA["capsule-recharge-projet"] = [
+        { t: 1.200, short: "1 · Bienvenue — le projet ChargeTN, ses quatre parties, son annexe", label: "0:01 · 1 · Bienvenue — le projet ChargeTN, ses quatre parties, son annexe" },
+        { t: 61.832, short: "2 · index.html — structure sémantique et tableau des tarifs", label: "1:02 · 2 · index.html — structure sémantique et tableau des tarifs" },
+        { t: 142.349, short: "3 · reservation.html — le formulaire de réservation et le multimédia", label: "2:22 · 3 · reservation.html — le formulaire de réservation et le multimédia" },
+        { t: 231.791, short: "4 · style.css — float, couleurs hexadécimales et mise en page", label: "3:52 · 4 · style.css — float, couleurs hexadécimales et mise en page" },
+        { t: 309.255, short: "5 · controle.js — tableaux, chaînes et caractères (questions 1 à 3)", label: "5:09 · 5 · controle.js — tableaux, chaînes et caractères (questions 1 à 3)" },
+        { t: 393.743, short: "6 · controle.js — téléphone, e-mail, immatriculation (questions 4 à 6)", label: "6:34 · 6 · controle.js — téléphone, e-mail, immatriculation (questions 4 à 6)" },
+        { t: 473.065, short: "7 · controle.js — dates, heure, coût et durée (questions 7 à 9)", label: "7:53 · 7 · controle.js — dates, heure, coût et durée (questions 7 à 9)" },
+        { t: 555.002, short: "8 · controle.js — la page réagit : boutons, vidéo, sons (questions 10 et 11)", label: "9:15 · 8 · controle.js — la page réagit : boutons, vidéo, sons (questions 10 et 11)" },
+        { t: 639.706, short: "9 · SQL — créer et compléter la base (LDD, questions 1 à 3)", label: "10:40 · 9 · SQL — créer et compléter la base (LDD, questions 1 à 3)" },
+        { t: 712.631, short: "10 · SQL — remplir, corriger, interroger (LMD, questions 4 à 7)", label: "11:53 · 10 · SQL — remplir, corriger, interroger (LMD, questions 4 à 7)" },
+        { t: 787.181, short: "11 · Bilan — les réflexes des trois parties, et la suite", label: "13:07 · 11 · Bilan — les réflexes des trois parties, et la suite" }
+      ];
       STI_CHAPITRES_MEDIA["capsule-recharge-voiture"] = [
         { t: 1.200, short: "1 · Bienvenue — le contenu visé de la synthèse n°2", label: "0:01 · 1 · Bienvenue — le contenu visé de la synthèse n°2" },
         { t: 53.008, short: "2 · Envoyer les données — formulaire POST et lien hypertexte", label: "0:53 · 2 · Envoyer les données — formulaire POST et lien hypertexte" },
@@ -2400,6 +2413,8 @@
           contenu += '<track kind="subtitles" src="' + prefixeAssetsSTI() + 'subtitles/PhpVariables-fr-v549.vtt" srclang="fr" label="Français" default />';
         } else if (slugVideo === "capsule-recharge-php") {
           contenu += '<track kind="subtitles" src="' + prefixeAssetsSTI() + 'subtitles/RechargePhp-fr-v706.vtt" srclang="fr" label="Français" default />';
+        } else if (slugVideo === "capsule-recharge-projet") {
+          contenu += '<track kind="subtitles" src="' + prefixeAssetsSTI() + 'subtitles/RechargeProjet-fr-v712.vtt" srclang="fr" label="Français" default />';
         } else if (slugVideo === "capsule-recharge-voiture") {
           contenu += '<track kind="subtitles" src="' + prefixeAssetsSTI() + 'subtitles/RechargeVoiture-fr-v707.vtt" srclang="fr" label="Français" default />';
         }
@@ -2788,6 +2803,8 @@
         var estBiblioListe = (sSlug === "capsule-biblio-liste" || sSlug.indexOf("capsule-correction-liste-biblio") !== -1);
         /* v706 : capsule « Recharge Véhicule électrique » — correction des quatre pages PHP, TP pratique (4ᵉ SI). */
         var estRechargePhp = (sSlug === "capsule-recharge-php" || sSlug.indexOf("capsule-correction-recharge-php") !== -1);
+        /* v712 : capsule « Recharge VE » — correction des parties HTML5/CSS3, JavaScript et SQL du projet pratique (4ᵉ SI). */
+        var estRechargeProjet = (sSlug === "capsule-recharge-projet" || sSlug.indexOf("capsule-correction-recharge-projet") !== -1);
         /* v707 : capsule « Recharge voiture électrique » — Synthèse PHP n°2 du cours (base station). */
         var estRechargeVoiture = (sSlug === "capsule-recharge-voiture" || sSlug.indexOf("capsule-synthese-recharge-voiture") !== -1);
         var estCssDisplay = (!estJsValidation && !estTpTrain && (sSlug === "css3-display" || sSlug.indexOf("displayanim.mp4") !== -1));
@@ -2810,7 +2827,7 @@
         var estCssDeco = (!estJsValidation && !estTpTrain && !estSqlSerieAny && !estHtml5 && !estCss3 && !estJs && !estPhpC && !estSql && (sSlug === "css-animee" || sSlug.indexOf("css-animee") !== -1 || (!sSlug && estPageCssDeco)));
         var estCssPos = (!estJsValidation && !estTpTrain && !estSqlSerieAny && !estHtml5 && !estCss3 && !estJs && !estPhpC && !estSql && !estCssDeco && (sSlug === "css-positionnement" || sSlug.indexOf("css-positionnement") !== -1 || (!sSlug && estPageCssPos)));
         var estGuichet = (!estJsValidation && !estTpTrain && !estSqlSerieAny && !estHtml5 && !estCss3 && !estJs && !estPhpC && !estSql && !estCssDeco && !estCssPos && (sSlug === "php-guichet" || sSlug.indexOf("php-guichet") !== -1 || sSlug === "guichet" || (!sSlug && estPageGuichet)));
-        if (!estTpEvenements && !estTpFormulaire && !estTpDisplay && !estTpTransitions && !estSqlSerieAny && !estHtml5 && !estCss3 && !estJs && !estPhpC && !estSql && !estCssDeco && !estCssPos && !estGuichet && !estCssDisplay && !estPhpSynthese && !estJsValidation && !estTpTrain && !estDefis37 && !estBouclePour && !estConsoleVariables && !estPhpVariables && !estFonctionsChaine && !estDateJs && !estPhpChaines && !estMissionCinema && !estCapsuleSql7 && !estClubWeb && !estBiblioListe && !estRechargePhp && !estRechargeVoiture) {
+        if (!estTpEvenements && !estTpFormulaire && !estTpDisplay && !estTpTransitions && !estSqlSerieAny && !estHtml5 && !estCss3 && !estJs && !estPhpC && !estSql && !estCssDeco && !estCssPos && !estGuichet && !estCssDisplay && !estPhpSynthese && !estJsValidation && !estTpTrain && !estDefis37 && !estBouclePour && !estConsoleVariables && !estPhpVariables && !estFonctionsChaine && !estDateJs && !estPhpChaines && !estMissionCinema && !estCapsuleSql7 && !estClubWeb && !estBiblioListe && !estRechargePhp && !estRechargeVoiture && !estRechargeProjet) {
           /* v577 : la vidéo du cours STI n'est pas dans la liste des capsules. */
           if (!estCoursSti) {
             return;
@@ -2854,6 +2871,7 @@
         if (estClubWeb) slugCible = "capsule-club-web";
         if (estBiblioListe) slugCible = "capsule-biblio-liste";
         if (estRechargePhp) slugCible = "capsule-recharge-php";
+        if (estRechargeProjet) slugCible = "capsule-recharge-projet";
         if (estRechargeVoiture) slugCible = "capsule-recharge-voiture";
         try {
           if (
@@ -2872,6 +2890,7 @@
         if (estClubWeb) url = prefixeAssetsSTI() + "videos/capsule-correction-club-web-v701.mp4";
         if (estBiblioListe) url = prefixeAssetsSTI() + "videos/capsule-correction-liste-biblio-v702.mp4";
         if (estRechargePhp) url = prefixeAssetsSTI() + "videos/capsule-correction-recharge-php-v706.mp4";
+        if (estRechargeProjet) url = prefixeAssetsSTI() + "videos/capsule-correction-recharge-projet-v712.mp4";
         if (estRechargeVoiture) url = prefixeAssetsSTI() + "videos/capsule-synthese-recharge-voiture-v707.mp4";
         var css3Qualite = "auto";
         if (estCss3) {
@@ -2888,6 +2907,7 @@
         if (estClubWeb) titre = titreOpt || "🎥 Club Web animé — correction du mini-projet (Synthèse HTML5 & CSS3)";
         if (estBiblioListe) titre = titreOpt || "🎥 Bibliothèque du lycée — correction de liste.php (TP pratique)";
         if (estRechargePhp) titre = titreOpt || "🎥 Recharge Véhicule électrique — les quatre pages PHP du corrigé (TP pratique)";
+        if (estRechargeProjet) titre = titreOpt || "🎥 Recharge Véhicule électrique — correction HTML5/CSS3, JavaScript et SQL (projet pratique)";
         if (estRechargeVoiture) titre = titreOpt || "🎥 Recharge voiture électrique — Synthèse PHP n°2 (cours)";
 
         var overlay = document.getElementById("sti-video-modal-overlay");

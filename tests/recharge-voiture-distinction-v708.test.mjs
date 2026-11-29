@@ -14,7 +14,7 @@ const ANCIEN = 'capsule-recharge-php';
 const NOUVEAU = 'capsule-recharge-voiture';
 const MP4_ANCIEN = 'capsule-correction-recharge-php-v706.mp4';
 const MP4_NOUVEAU = 'capsule-synthese-recharge-voiture-v707.mp4';
-const REVISION = 'distinction-recharge-v708';
+const REVISION = 'capsule-recharge-projet-v712';
 
 function extraireFonction(source, nom) {
   const debut = source.indexOf('function ' + nom + '(');
@@ -102,15 +102,16 @@ test('v708 : le catalogue et le lecteur ne peuvent plus confondre les deux slugs
 
 test('v708 : les fichiers clarifiés repartent chez les appareils installés', () => {
   const sw = read('sw.js');
-  assert.match(sw, /var VERSION_PUBLIEE = "v711";/);
+  assert.match(sw, /var VERSION_PUBLIEE = "v712";/);
   /* v709 : les trois pages dont la carte Bac pratique change repartent avec
      leur propre révision ; le catalogue et le lecteur commun restent en v708. */
   for (const page of ['./cours/php.html', './index.html', './exercices/series-exercices.html'])
-    assert.ok(sw.includes(`{ url: "${page}", revision: "recharge-ve-projet-v710"`), page);
+    assert.ok(sw.includes(`{ url: "${page}", revision: "capsule-recharge-projet-v712"`), page);
   for (const page of ['./assets/js/app.js', './assets/js/lecteur-commun.js'])
     assert.ok(sw.includes(`{ url: "${page}", revision: "${REVISION}"`), page);
-  /* Le lecteur historique et les MP4 ne changent pas dans ce lot. */
-  assert.ok(sw.includes('{ url: "./assets/js/protection.js", revision: "capsule-recharge-voiture-v707"'));
+  /* v712 : le lecteur historique accueille la capsule des parties 1 à 3 et
+     repart donc avec sa révision ; les MP4 des deux capsules ne changent pas. */
+  assert.ok(sw.includes('{ url: "./assets/js/protection.js", revision: "capsule-recharge-projet-v712"'));
   assert.ok(sw.includes(`"./assets/videos/${MP4_ANCIEN}"`));
   assert.ok(sw.includes(`"./assets/videos/${MP4_NOUVEAU}"`));
 });
