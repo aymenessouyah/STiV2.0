@@ -226,7 +226,7 @@ test('la capsule est dans le paquet hors-ligne et versionnée', () => {
   assert.ok(sw.includes(`"./assets/subtitles/DateJS-fr-v565.vtt"`), 'VTT hors-ligne');
   /* v573 : l'accueil et le livre connecté repartent au lot « 3ème SI 2026 ». */
   const REV_PAGES = { './index.html': 'capsule-recharge-projet-v712', './cours/javascript.html': 'capsule-recharge-projet-v712',
-    './cours/php.html': 'capsule-recharge-projet-v712', './assets/js/app.js': 'capsule-recharge-projet-v712', './assets/js/protection.js': 'capsule-recharge-projet-v712',
+    './cours/php.html': 'capsule-recharge-projet-v713', './assets/js/app.js': 'capsule-recharge-projet-v712', './assets/js/protection.js': 'capsule-recharge-projet-v712',
     './assets/js/admin-vues-videos.js': 'capsule-recharge-projet-v712', './assets/js/lecteur-commun.js': 'capsule-recharge-projet-v712' };
   const attendu = (page) => REV_PAGES[page] || 'cours-sti-v578';
   for (const page of ['./index.html', './cours/javascript.html', './assets/js/app.js',

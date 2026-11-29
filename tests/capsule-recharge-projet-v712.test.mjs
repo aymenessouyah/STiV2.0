@@ -51,5 +51,5 @@ test('v712 : les cartes du sujet proposent la capsule des parties 1 à 3', () =>
     assert.ok(html.includes('correction HTML, CSS, JavaScript et SQL'), page);
   }
   const sw = read('sw.js');
-  assert.match(sw, /var VERSION_PUBLIEE = "v712";/);
+  assert.match(sw, /var VERSION_PUBLIEE = "v713";/);
 });

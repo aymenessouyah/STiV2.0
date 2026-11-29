@@ -1,10 +1,10 @@
 {
   "version": "v582-sti-atelier-v386",
-  "versionPubliee": "v712",
-  "generatedAt": "2026-11-29T09:44:58Z",
+  "versionPubliee": "v713",
+  "generatedAt": "2026-11-29T15:55:18Z",
   "scope": "installation-complete-windows-sans-doublons-de-casse",
   "totalFiles": 839,
-  "totalBytes": 1632137934,
+  "totalBytes": 1632140402,
   "files": [
     {
       "path": "404.html",
@@ -1513,8 +1513,8 @@
     },
     {
       "path": "cours/php.html",
-      "bytes": 216790,
-      "gitSha": "c3f1aa7f62cc3eb28c0bce5b97293e6ce6cb171b"
+      "bytes": 218070,
+      "gitSha": "8fa18e7829da7155712dcfa0a23dd05b3b648cca"
     },
     {
       "path": "cours/sql-bases-ldd-lmd-lcd.html",
@@ -1533,8 +1533,8 @@
     },
     {
       "path": "cours/sql.html",
-      "bytes": 155118,
-      "gitSha": "33d31f315ec47150e7af7090f326013b8eeea1fe"
+      "bytes": 156306,
+      "gitSha": "efb8aefd155b54466445b7614e93541783aed5d9"
     },
     {
       "path": "cours/systemes-technologies-internet.html",
@@ -4199,7 +4199,7 @@
     {
       "path": "sw.js",
       "bytes": 120690,
-      "gitSha": "cd4fdb648c61e0c982fd5741e28983a64b648a9d"
+      "gitSha": "5fba1110cd91b2a555897ec5a605cecb599f6a81"
     }
   ]
 }
