@@ -88,13 +88,14 @@ test('la capsule Recharge VE est annoncée sur les pages du sujet et hors-ligne'
   assert.ok(read('exercices/series-exercices.html').includes(`data-video-open="${SLUG}"`), 'catalogue des séries');
 
   const sw = read('sw.js');
-  assert.match(sw, /var VERSION_PUBLIEE = "v712";/);
+  assert.match(sw, /var VERSION_PUBLIEE = "v713";/);
   for (const chemin of [`./${MP4}`, `./${VTT}`])
     assert.ok(sw.includes(`"${chemin}"`), chemin);
   /* v708 : les libellés distinguent les deux capsules ; v709 : les pages dont
      la carte Bac Pratique est épurée repartent avec leur propre révision. */
-  for (const page of ['./index.html', './cours/php.html'])
-    assert.ok(sw.includes(`{ url: "${page}", revision: "capsule-recharge-projet-v712"`), page);
+  assert.ok(sw.includes('{ url: "./index.html", revision: "capsule-recharge-projet-v712"'));
+  /* v713 : la page PHP repart avec la carte vidéo de la capsule des parties 1 à 3. */
+  assert.ok(sw.includes('{ url: "./cours/php.html", revision: "capsule-recharge-projet-v713"'));
   for (const page of ['./assets/js/app.js', './assets/js/lecteur-commun.js'])
     assert.ok(sw.includes(`{ url: "${page}", revision: "capsule-recharge-projet-v712"`), page);
   assert.ok(sw.includes('{ url: "./exercices/series-exercices.html", revision: "capsule-recharge-projet-v712"'),

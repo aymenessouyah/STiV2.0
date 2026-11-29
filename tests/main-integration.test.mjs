@@ -76,9 +76,9 @@ test('fusion du service worker : cache inédit, révisions XP/médias et refonte
   assert.equal(revisions.get('./assets/js/admin.js'), 'capsule-recharge-voiture-v707');
   assert.equal(revisions.get('./assets/css/cours.css'), 'retrait-fond-cours-v508');
   /* v563 : le cours SQL accueille la convention d'écriture d'un schéma. */
-  assert.equal(revisions.get('./cours/sql.html'), 'capsule-recharge-projet-v712');
+  assert.equal(revisions.get('./cours/sql.html'), 'capsule-recharge-projet-v713');
   /* v549 : la page PHP reçoit la capsule des variables. */
-  assert.equal(revisions.get('./cours/php.html'), 'capsule-recharge-projet-v712');
+  assert.equal(revisions.get('./cours/php.html'), 'capsule-recharge-projet-v713');
   /* v523 : le cours JavaScript reçoit les liens du TP Train. */
   assert.equal(revisions.get('./cours/javascript.html'), 'capsule-recharge-projet-v712');
   assert.equal(revisions.get('./cours/html5.html'), 'retrait-explore-float-v629');

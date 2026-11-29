@@ -70,7 +70,7 @@ test('v710 : les pages annoncent le projet 6 h / 30 points, plus l’ancien 3 h'
     assert.ok(code.includes('mysqli_query'), php);
   }
   const sw = read('sw.js');
-  assert.match(sw, /var VERSION_PUBLIEE = "v712";/);
+  assert.match(sw, /var VERSION_PUBLIEE = "v713";/);
   for (const livrable of ['enonce/Enonce_Recharge_VE.pdf', 'Recharge_VE_Ressources.zip',
                           'corrige/Recharge_VE_Corrige.zip'])
     assert.ok(sw.includes(`{ url: "./${BASE}/${livrable}", revision: "recharge-ve-projet-v710"`), livrable);

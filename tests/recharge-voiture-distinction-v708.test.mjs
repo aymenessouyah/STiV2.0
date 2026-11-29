@@ -102,11 +102,13 @@ test('v708 : le catalogue et le lecteur ne peuvent plus confondre les deux slugs
 
 test('v708 : les fichiers clarifiés repartent chez les appareils installés', () => {
   const sw = read('sw.js');
-  assert.match(sw, /var VERSION_PUBLIEE = "v712";/);
+  assert.match(sw, /var VERSION_PUBLIEE = "v713";/);
   /* v709 : les trois pages dont la carte Bac pratique change repartent avec
      leur propre révision ; le catalogue et le lecteur commun restent en v708. */
-  for (const page of ['./cours/php.html', './index.html', './exercices/series-exercices.html'])
+  for (const page of ['./index.html', './exercices/series-exercices.html'])
     assert.ok(sw.includes(`{ url: "${page}", revision: "capsule-recharge-projet-v712"`), page);
+  /* v713 : la page PHP repart avec la carte vidéo de la capsule des parties 1 à 3. */
+  assert.ok(sw.includes('{ url: "./cours/php.html", revision: "capsule-recharge-projet-v713"'));
   for (const page of ['./assets/js/app.js', './assets/js/lecteur-commun.js'])
     assert.ok(sw.includes(`{ url: "${page}", revision: "${REVISION}"`), page);
   /* v712 : le lecteur historique accueille la capsule des parties 1 à 3 et

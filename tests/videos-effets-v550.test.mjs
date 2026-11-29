@@ -107,7 +107,7 @@ test('le lot v550 est publié et versionné', () => {
   assert.match(sw, /var UPDATE_ID = "v582-journal-connexions"/);
   assert.match(sw, /url: "\.\/assets\/js\/app\.js", revision: "capsule-recharge-projet-v712"/);
   assert.match(sw, /url: "\.\/index\.html", revision: "capsule-recharge-projet-v712"/);
-  assert.match(sw, /url: "\.\/cours\/php\.html", revision: "capsule-recharge-projet-v712"/);
+  assert.match(sw, /url: "\.\/cours\/php\.html", revision: "capsule-recharge-projet-v713"/);
   /* la capsule des boucles reste hors du delta automatique (média lourd) */
   assert.ok(!sw.split('var UPDATE_FILES = [')[1].split('];')[0].includes('BouclePour-v547.mp4'));
 });

@@ -89,11 +89,13 @@ test('le sujet Recharge VE porte la catégorie Similaire Bac Pratique sur toutes
   /* v710 : toutes les pages portant la carte du sujet repartent avec la
      révision du projet (6 h / 30 points, partie JavaScript ajoutée). */
   const sw = read('sw.js');
-  for (const page of ['./cours/sql.html', './cours/javascript.html'])
-    assert.ok(sw.includes(`{ url: "${page}", revision: "capsule-recharge-projet-v712"`), page);
+  assert.ok(sw.includes('{ url: "./cours/javascript.html", revision: "capsule-recharge-projet-v712"'));
+  /* v713 : la page SQL repart elle aussi avec la carte vidéo de la capsule. */
+  assert.ok(sw.includes('{ url: "./cours/sql.html", revision: "capsule-recharge-projet-v713"'));
   for (const page of ['./exercices/series-exercices.html'])
     assert.ok(sw.includes(`{ url: "${page}", revision: "capsule-recharge-projet-v712"`), page);
-  for (const page of ['./index.html', './cours/php.html'])
-    assert.ok(sw.includes(`{ url: "${page}", revision: "capsule-recharge-projet-v712"`), page);
-  assert.match(sw, /var VERSION_PUBLIEE = "v712";/);
+  assert.ok(sw.includes('{ url: "./index.html", revision: "capsule-recharge-projet-v712"'));
+  /* v713 : la page PHP repart avec la carte vidéo de la capsule des parties 1 à 3. */
+  assert.ok(sw.includes('{ url: "./cours/php.html", revision: "capsule-recharge-projet-v713"'));
+  assert.match(sw, /var VERSION_PUBLIEE = "v713";/);
 });
